@@ -1,0 +1,12 @@
+# 本地预览和打包产物
+/preview-profile/
+/live-check.html
+/Nick.zip
+
+# 本地配置与系统文件
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
